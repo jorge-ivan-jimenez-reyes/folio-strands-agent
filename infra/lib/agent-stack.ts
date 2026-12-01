@@ -7,6 +7,9 @@ import * as logs from "aws-cdk-lib/aws-logs";
 import * as s3 from "aws-cdk-lib/aws-s3";
 import * as s3n from "aws-cdk-lib/aws-s3-notifications";
 import * as sns from "aws-cdk-lib/aws-sns";
+import * as cloudfront from "aws-cdk-lib/aws-cloudfront";
+import * as origins from "aws-cdk-lib/aws-cloudfront-origins";
+import * as s3deploy from "aws-cdk-lib/aws-s3-deployment";
 import * as subs from "aws-cdk-lib/aws-sns-subscriptions";
 import { Construct } from "constructs";
 
@@ -97,6 +100,30 @@ export class AgentStack extends Stack {
       new s3n.LambdaDestination(fn),
       { prefix: "facturas/" },
     );
+
+    // Página pública de solo lectura (video, diagrama, ejemplos) para la entrega. No sube nada ni invoca al agente.
+    const siteBucket = new s3.Bucket(this, "SiteBucket", {
+      blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
+      enforceSSL: true,
+      encryption: s3.BucketEncryption.S3_MANAGED,
+      removalPolicy: RemovalPolicy.DESTROY,
+      autoDeleteObjects: true,
+    });
+    const site = new cloudfront.Distribution(this, "SiteCdn", {
+      defaultRootObject: "index.html",
+      defaultBehavior: {
+        origin: origins.S3BucketOrigin.withOriginAccessControl(siteBucket),
+        viewerProtocolPolicy: cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
+      },
+      comment: "Folio demo page - Agent Dash",
+    });
+    new s3deploy.BucketDeployment(this, "SiteDeploy", {
+      sources: [s3deploy.Source.asset(path.join(__dirname, "../../demo/site"))],
+      destinationBucket: siteBucket,
+      distribution: site,
+      memoryLimit: 512,
+    });
+    new CfnOutput(this, "SiteUrl", { value: `https://${site.distributionDomainName}` });
 
     const url = fn.addFunctionUrl({ authType: lambda.FunctionUrlAuthType.AWS_IAM });
 

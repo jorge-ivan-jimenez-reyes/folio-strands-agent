@@ -21,6 +21,9 @@ s3 = boto3.client("s3", region_name=REGION)
 ddb = boto3.client("dynamodb", region_name=REGION)
 logs = boto3.client("logs", region_name=REGION)
 LOG_GROUP = next(g["logGroupName"] for g in logs.describe_log_groups(logGroupNamePrefix="AgentDash-AgentLogs")["logGroups"])
+# Tope de fotos por proceso (para cuando la página se abre al público un rato): cada foto invoca Bedrock.
+MAX_SUBIDAS = int(__import__("os").environ.get("MAX_SUBIDAS", "0")) or None
+subidas = 0
 MUESTRAS = {"brigada": ["demo/hojas/hoja-san-martin-peras.jpg", "demo/hojas/hoja-metlatonoc.jpg"],
             "facturas": ["demo/otros-casos/facturas-pyme.jpg"]}
 
@@ -82,12 +85,16 @@ class H(BaseHTTPRequestHandler):
         tipo = parse_qs(u.query).get("tipo", [""])[0]
         if u.path != "/subir" or tipo not in TABLAS:
             return self._json({"error": "usa /subir?tipo=brigada|facturas"}, 400)
+        global subidas
+        if MAX_SUBIDAS and subidas >= MAX_SUBIDAS:
+            return self._json({"error": "Demo limit reached for now. Watch the video or check the repo."}, 429)
         datos = self.rfile.read(int(self.headers.get("content-length", 0)))
         if not datos or len(datos) > int(3.75 * 1024 * 1024):
             return self._json({"error": "la foto debe pesar entre 1 byte y 3.75 MB"}, 400)
         ts = time.strftime("%Y%m%d-%H%M%S")
         key = f"hojas/hoja-{ts}.jpg" if tipo == "brigada" else f"facturas/facturas-{ts}.jpg"
         s3.put_object(Bucket=BUCKET, Key=key, Body=datos, ContentType="image/jpeg")
+        subidas += 1
         self._json({"key": key, "tipo": tipo})
 
 
