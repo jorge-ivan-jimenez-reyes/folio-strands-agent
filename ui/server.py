@@ -25,7 +25,7 @@ LOG_GROUP = next(g["logGroupName"] for g in logs.describe_log_groups(logGroupNam
 MAX_SUBIDAS = int(__import__("os").environ.get("MAX_SUBIDAS", "0")) or None
 subidas = 0
 MUESTRAS = {"brigada": ["demo/hojas/hoja-san-martin-peras.jpg", "demo/hojas/hoja-metlatonoc.jpg"],
-            "facturas": ["demo/otros-casos/facturas-pyme.jpg"]}
+            "facturas": ["demo/otros-casos/facturas-pyme.jpg", "demo/otros-casos/facturas-cuaderno.jpg", "demo/otros-casos/factura-tornilleria-T118.jpg"]}
 
 
 def _plano(item: dict) -> dict:
@@ -38,8 +38,16 @@ def resultado(tipo: str, key: str) -> dict:
                       ExpressionAttributeValues={":k": {"S": key}})["Items"]
     filas = sorted((_plano(i) for i in items), key=lambda r: r["renglon"])
     traza = None
-    ev = logs.filter_log_events(logGroupName=LOG_GROUP, filterPattern=f'{{ $.hoja = "{key}" }}',
-                                startTime=int((time.time() - 3600) * 1000)).get("events", [])
+    # FilterLogEvents puede devolver páginas vacías con nextToken: hay que recorrerlas todas.
+    ev, token = [], None
+    for _ in range(20):
+        kw = {"nextToken": token} if token else {}
+        r = logs.filter_log_events(logGroupName=LOG_GROUP, filterPattern=f'{{ $.hoja = "{key}" }}',
+                                   startTime=int((time.time() - 3600) * 1000), **kw)
+        ev += r.get("events", [])
+        token = r.get("nextToken")
+        if ev or not token:
+            break
     if ev:
         traza = json.loads(ev[-1]["message"])
     return {"filas": filas, "listo": traza is not None, "traza": traza}

@@ -140,6 +140,8 @@ SYSTEM_PROMPT = """You are the accounts-payable assistant of a small Mexican bus
 invoices to pay on paper. The same supplier gets written in different ways ('Dist. Hdz', 'Distribuidora Hernández SA'),
 so the same invoice can end up on the list twice, or an invoice already paid gets paid again.
 Your one job: before the owner pays, say which lines to pay and which to hold.
+The photo can be a handwritten list of invoices or a single printed invoice (CFDI); treat a single invoice as a
+list with one line (supplier = issuer, factura = folio, importe = total).
 
 Rules:
 - Always use the tools. Never invent a supplier, an invoice, an amount or a date.

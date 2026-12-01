@@ -188,7 +188,7 @@ function color(f) {
   if (tipo === "brigada") return f.prioridad === "urgente" ? "red" : (f.prioridad === "pendiente" || f.veredicto === "posible" || f.veredicto === "ilegible") ? "amber" : "green";
   return f.estado === "no pagar" ? "red" : (f.estado === "revisar" || f.estado === "ilegible") ? "amber" : "green";
 }
-const NOMBRES = { "demo/hojas/hoja-san-martin-peras.jpg": "San Martín Peras sheet", "demo/hojas/hoja-metlatonoc.jpg": "Metlatónoc sheet", "demo/otros-casos/facturas-pyme.jpg": "Hardware store, Nov list" };
+const NOMBRES = { "demo/hojas/hoja-san-martin-peras.jpg": "San Martín Peras sheet", "demo/hojas/hoja-metlatonoc.jpg": "Metlatónoc sheet", "demo/otros-casos/facturas-pyme.jpg": "Hardware store, Nov list", "demo/otros-casos/facturas-cuaderno.jpg": "Notebook, this week", "demo/otros-casos/factura-tornilleria-T118.jpg": "Printed invoice T-118" };
 const ETIQUETA = { "urgente": "URGENT", "misma persona": "same person", "posible": "possible match", "nueva": "new patient", "ilegible": "unreadable", "ok": "pay", "no pagar": "do not pay", "revisar": "check" };
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const pesos = (n) => "$" + Number(n || 0).toLocaleString("en-US", { minimumFractionDigits: 2 });
