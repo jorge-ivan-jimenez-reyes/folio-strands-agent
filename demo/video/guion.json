@@ -1,0 +1,11 @@
+{
+  "idioma": "en",
+  "escenas": [
+    {"id": "1-intro", "voz": "This is Folio, a Strands agent that reads paper records."},
+    {"id": "2-diagrama", "voz": "A nurse takes a photo of the sheet. It lands in S3, the upload starts a Lambda, and a Strands agent on Bedrock takes it from there. Results go to DynamoDB, and SNS sends an email when something is urgent."},
+    {"id": "3-brigada", "voz": "In rural Mexico, cancer screening brigades register women on paper. When the same woman comes back a year later, her name gets written differently, and a new record gets opened. Here the agent reads three handwritten lines. For each woman it searches the records with the name as written, and pulls her history when there's an abnormal result. Berta Basquez is folio JUX-003, with a BI-RADS 4 mammogram from 2025 and no biopsy on record. She's flagged urgent, and the coordinator gets an email."},
+    {"id": "4-facturas", "voz": "And it's not only for brigades. Same agent and same stack, with a different prompt and different tools. This hardware store keeps its invoices to pay on paper. Dist. H D Z and Distribuidora Hernández are the same supplier, with the same invoice listed twice, and another invoice was already paid on November 15. The agent holds three invoices and tells the owner before the money goes out."},
+    {"id": "5-consola", "voz": "Every run is real. Here's the DynamoDB table, with one item per line. Here are the CloudWatch logs, with the agent's tool trace, at about eighteen seconds per sheet. And the architecture: S3, Lambda, Strands on Bedrock, DynamoDB and SNS, deployed with CDK."},
+    {"id": "6-cierre", "voz": "A deterministic matcher scores similarity, the agent decides the steps, and a person makes the final call. All data is fictitious."}
+  ]
+}

@@ -1,0 +1,735 @@
+{
+ "aviso": "Datos ficticios",
+ "pacientes": [
+  {
+   "id": "6fdb1d06-3db4-52e7-ab98-b4a9fa10f135",
+   "folio": "JUX-001",
+   "nombre": "María del Carmen",
+   "apellidoPaterno": "López",
+   "apellidoMaterno": "Hernández",
+   "nacimiento": "1974-06-12",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-03-14",
+     "resultado": "normal"
+    },
+    {
+     "tipo": "exploracion",
+     "fecha": "2025-03-14",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "35c02e5b-3acf-5db5-aaef-391722eb9660",
+   "folio": "JUX-002",
+   "nombre": "Ma. del Carmen",
+   "apellidoPaterno": "López",
+   "apellidoMaterno": "Hdz",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-18",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "788ff09d-41d6-56cc-a52d-b618cca2c0af",
+   "folio": "JUX-003",
+   "nombre": "Bertha",
+   "apellidoPaterno": "Vázquez",
+   "apellidoMaterno": "Ruiz",
+   "nacimiento": "1969-10-03",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-03-14",
+     "resultado": "anormal",
+     "nota": "BI-RADS 4 en mama izquierda. Se refiere a biopsia."
+    }
+   ]
+  },
+  {
+   "id": "b573a694-e572-5354-a954-fa408709b06d",
+   "folio": "JUX-004",
+   "nombre": "Berta",
+   "apellidoPaterno": "Basquez",
+   "apellidoMaterno": "Ruiz",
+   "nacimiento": "1969-10-03",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2026-11-18",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "0c51fa08-d375-58f4-a7a1-e67bb8996994",
+   "folio": "MET-001",
+   "nombre": "Guadalupe",
+   "apellidoPaterno": "Martínez",
+   "apellidoMaterno": "Cruz",
+   "nacimiento": "1968-01-25",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    },
+    {
+     "tipo": "exploracion",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "463344a9-e962-53fa-a802-6d57b6992941",
+   "folio": "MET-002",
+   "nombre": "Lupe",
+   "apellidoPaterno": "Mtz",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2026-11-19",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "932ad353-c88b-5224-a965-da8fd1263015",
+   "folio": "MET-003",
+   "nombre": "Rosario",
+   "apellidoPaterno": "Hernández",
+   "apellidoMaterno": "Jiménez",
+   "nacimiento": "1977-08-09",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-06-20",
+     "resultado": "anormal",
+     "nota": "LEIBG (lesión de bajo grado). Repetir en 6 meses."
+    }
+   ]
+  },
+  {
+   "id": "a402571a-6201-58cc-a6a9-4b118d24093b",
+   "folio": "MET-004",
+   "nombre": "Chayo",
+   "apellidoPaterno": "Hernandez",
+   "apellidoMaterno": "Gimenez",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-19",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "0a67cb5d-32b2-5870-adcf-ebb88b322120",
+   "folio": "HUE-001",
+   "nombre": "Yolanda",
+   "apellidoPaterno": "Sánchez",
+   "apellidoMaterno": "Ramírez",
+   "nacimiento": "1981-02-14",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "9dd4a03c-5aec-5cea-a89f-3a4130c1f8f0",
+   "folio": "HUE-002",
+   "nombre": "Yola",
+   "apellidoPaterno": "Sanches",
+   "apellidoMaterno": "Ramires",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2026-11-20",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "e7a0eb30-bf4e-54d0-aa82-7c0eb1360369",
+   "folio": "HUE-003",
+   "nombre": "Juana",
+   "apellidoPaterno": "Gómez",
+   "apellidoMaterno": "Villalobos",
+   "nacimiento": "1972-05-30",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    },
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "340e78b8-0f88-569b-af2d-d83398fb6b5b",
+   "folio": "HUE-004",
+   "nombre": "Juana",
+   "apellidoPaterno": "Gomes",
+   "apellidoMaterno": "Viyalobos",
+   "nacimiento": "1972-05-30",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "exploracion",
+     "fecha": "2026-11-20",
+     "resultado": "anormal",
+     "nota": "Nódulo palpable en cuadrante superior externo derecho."
+    }
+   ]
+  },
+  {
+   "id": "09c591c1-0207-5ab0-a21e-b8b2b5c0048f",
+   "folio": "MET-005",
+   "nombre": "Felipa",
+   "apellidoPaterno": "Ramírez",
+   "apellidoMaterno": "Ortiz",
+   "nacimiento": "1956-04-03",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "38d20cda-330e-5590-a8b4-43cc1d59c807",
+   "folio": "MET-006",
+   "nombre": "Felipa",
+   "apellidoPaterno": "Ramírez",
+   "apellidoMaterno": "Ortiz",
+   "nacimiento": "1983-09-18",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-19",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "f5b9bf6b-4cef-56c1-a0f4-8e100684c59e",
+   "folio": "HUE-005",
+   "nombre": "Margarita",
+   "apellidoPaterno": "Cruz",
+   "apellidoMaterno": "Bautista",
+   "nacimiento": "1960-11-30",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-09-05",
+     "resultado": "anormal",
+     "nota": "BI-RADS 3. Control en 6 meses."
+    }
+   ]
+  },
+  {
+   "id": "b3344df6-fa2e-5778-ace2-ec477333a194",
+   "folio": "HUE-006",
+   "nombre": "Margarita",
+   "apellidoPaterno": "Cruz",
+   "apellidoMaterno": "Bautista",
+   "nacimiento": "1988-02-07",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2026-11-20",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "0c7efb31-3050-5eac-ade0-dd8ae867d0dd",
+   "folio": "JUX-005",
+   "nombre": "Catalina",
+   "apellidoPaterno": "Mendoza",
+   "apellidoMaterno": "Pérez",
+   "nacimiento": "1965-07-21",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-03-14",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "9e23d9bb-3342-549d-a53b-e3b33eb7d2d6",
+   "folio": "JUX-006",
+   "nombre": "Antonia",
+   "apellidoPaterno": "Santiago",
+   "apellidoMaterno": "Reyes",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-03-14",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "06097c1e-57d2-5aee-aa4f-d587cc8dc475",
+   "folio": "JUX-007",
+   "nombre": "Eulalia",
+   "apellidoPaterno": "García",
+   "apellidoMaterno": "Luna",
+   "nacimiento": "1958-12-02",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-03-14",
+     "resultado": "anormal",
+     "nota": "BI-RADS 4. Pendiente cita en hospital de Huajuapan."
+    },
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2025-03-14",
+     "resultado": "anormal"
+    }
+   ]
+  },
+  {
+   "id": "891046b5-34c2-5bb0-a9bd-74bfd8d87ce8",
+   "folio": "JUX-008",
+   "nombre": "Isabel",
+   "apellidoPaterno": "Ortiz",
+   "apellidoMaterno": "Aguilar",
+   "nacimiento": "1990-03-15",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-18",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "e5ee44f1-5cbe-5c63-a7ac-43981d547e45",
+   "folio": "JUX-009",
+   "nombre": "Teodora",
+   "apellidoPaterno": "Bautista",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "exploracion",
+     "fecha": "2026-11-18",
+     "resultado": "normal"
+    },
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-18",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "c2933d12-910f-560c-a142-2934883eb625",
+   "folio": "JUX-010",
+   "nombre": "Leticia",
+   "apellidoPaterno": "Flores",
+   "apellidoMaterno": "Vargas",
+   "nacimiento": "1983-05-08",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-03-14",
+     "resultado": "normal"
+    },
+    {
+     "tipo": "exploracion",
+     "fecha": "2025-03-14",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "91a6c6f8-7cc7-594f-ad60-867fb45942b0",
+   "folio": "JUX-011",
+   "nombre": "Refugio",
+   "apellidoPaterno": "Domínguez",
+   "apellidoMaterno": "Salazar",
+   "nacimiento": "1971-09-27",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2026-11-18",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "0867cd11-843c-53a5-a971-5e4e77ff8d17",
+   "folio": "JUX-012",
+   "nombre": "Natalia",
+   "apellidoPaterno": "Chávez",
+   "apellidoMaterno": "Morales",
+   "nacimiento": "1995-01-11",
+   "comunidad": "San Martín Peras",
+   "municipio": "San Martín Peras, Oaxaca",
+   "estudios": [
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2025-03-14",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "3a97c82d-023a-5b8b-a431-e75fa958da1b",
+   "folio": "MET-007",
+   "nombre": "Dolores",
+   "apellidoPaterno": "Rojas",
+   "apellidoMaterno": "Navarro",
+   "nacimiento": "1962-02-19",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "4354d65f-92f3-5e8c-ae25-9cb13c9c5a72",
+   "folio": "MET-008",
+   "nombre": "Estela",
+   "apellidoPaterno": "Torres",
+   "apellidoMaterno": "Campos",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-06-20",
+     "resultado": "anormal",
+     "nota": "ASC-US. Se toma VPH."
+    }
+   ]
+  },
+  {
+   "id": "25206fbf-4430-501a-a46d-b55ed9b0e736",
+   "folio": "MET-009",
+   "nombre": "Petra",
+   "apellidoPaterno": "Velasco",
+   "apellidoMaterno": "Ríos",
+   "nacimiento": "1959-06-06",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2026-11-19",
+     "resultado": "pendiente"
+    },
+    {
+     "tipo": "exploracion",
+     "fecha": "2026-11-19",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "7613d31c-0001-5bd4-a902-504b8bc3d0b9",
+   "folio": "MET-010",
+   "nombre": "Irma",
+   "apellidoPaterno": "Castillo",
+   "apellidoMaterno": "Medina",
+   "nacimiento": "1979-11-23",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "a178c384-1e58-5c00-a66d-5f2c963f2c6b",
+   "folio": "MET-011",
+   "nombre": "Lucía",
+   "apellidoPaterno": "Herrera",
+   "apellidoMaterno": "Delgado",
+   "nacimiento": "1986-04-17",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2026-11-19",
+     "resultado": "pendiente"
+    },
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-19",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "00960353-e282-5ece-a5cd-02562ad2a371",
+   "folio": "MET-012",
+   "nombre": "Socorro",
+   "apellidoPaterno": "Nava",
+   "apellidoMaterno": "Guzmán",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    },
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "fe5061f7-1da0-54b1-aec3-544c7e19c495",
+   "folio": "MET-013",
+   "nombre": "Agustina",
+   "apellidoPaterno": "Peralta",
+   "apellidoMaterno": "Solís",
+   "nacimiento": "1967-10-30",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "exploracion",
+     "fecha": "2026-11-19",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "0ad41154-7ad4-5eeb-a990-b3ab0b5449c0",
+   "folio": "MET-014",
+   "nombre": "Viviana",
+   "apellidoPaterno": "Salgado",
+   "apellidoMaterno": "Moreno",
+   "nacimiento": "1992-08-02",
+   "comunidad": "Metlatónoc",
+   "municipio": "Metlatónoc, Guerrero",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-06-20",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "0c25070f-584d-5de1-a586-7f3edcf3c6b4",
+   "folio": "HUE-007",
+   "nombre": "Graciela",
+   "apellidoPaterno": "Carrillo",
+   "apellidoMaterno": "Ibarra",
+   "nacimiento": "1964-03-09",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "f5019c48-8ce7-5983-a9e3-07d1c52ae51d",
+   "folio": "HUE-008",
+   "nombre": "Martina",
+   "apellidoPaterno": "De la Torre",
+   "apellidoMaterno": "Rentería",
+   "nacimiento": "1975-12-12",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2026-11-20",
+     "resultado": "pendiente"
+    },
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-20",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "4aa95c50-92f6-5acb-a867-9083d872e9f6",
+   "folio": "HUE-009",
+   "nombre": "Ofelia",
+   "apellidoPaterno": "Robles",
+   "apellidoMaterno": "Zamora",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    },
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "5a6c06bd-d4bd-5c52-a44c-fa3c285adea9",
+   "folio": "HUE-010",
+   "nombre": "Elvira",
+   "apellidoPaterno": "Montes",
+   "apellidoMaterno": "Arellano",
+   "nacimiento": "1957-07-04",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2025-09-05",
+     "resultado": "anormal",
+     "nota": "BI-RADS 5. Referida a oncología en Guadalajara."
+    }
+   ]
+  },
+  {
+   "id": "e6be4f0b-14ed-58f0-a563-70ad5ec81524",
+   "folio": "HUE-011",
+   "nombre": "Silvia",
+   "apellidoPaterno": "Escobedo",
+   "apellidoMaterno": "Lara",
+   "nacimiento": "1989-09-21",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "papanicolaou",
+     "fecha": "2026-11-20",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "b5ab5a6a-5b5a-560f-a02e-21737b4ec224",
+   "folio": "HUE-012",
+   "nombre": "Rebeca",
+   "apellidoPaterno": "Valdez",
+   "apellidoMaterno": "Quintero",
+   "nacimiento": "1980-01-28",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "exploracion",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    }
+   ]
+  },
+  {
+   "id": "f31c600f-5500-5e0b-a2a6-b1bb9fefbd85",
+   "folio": "HUE-013",
+   "nombre": "Amparo",
+   "apellidoPaterno": "Jáuregui",
+   "apellidoMaterno": "Fuentes",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "mastografia",
+     "fecha": "2026-11-20",
+     "resultado": "pendiente"
+    }
+   ]
+  },
+  {
+   "id": "6e13a562-30be-59d1-a874-64eae9b0308d",
+   "folio": "HUE-014",
+   "nombre": "Norma",
+   "apellidoPaterno": "Ochoa",
+   "apellidoMaterno": "Cervantes",
+   "nacimiento": "1984-06-16",
+   "comunidad": "Huejuquilla",
+   "municipio": "Huejuquilla el Alto, Jalisco",
+   "estudios": [
+    {
+     "tipo": "ultrasonido",
+     "fecha": "2025-09-05",
+     "resultado": "normal"
+    }
+   ]
+  }
+ ]
+}

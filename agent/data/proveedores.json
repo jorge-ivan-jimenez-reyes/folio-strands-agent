@@ -1,0 +1,15 @@
+{
+  "aviso": "Datos ficticios",
+  "proveedores": [
+    {"id": "PRV-001", "razonSocial": "Distribuidora Hernández SA de CV", "rfc": "DHE0905123K1"},
+    {"id": "PRV-002", "razonSocial": "Cementos del Bajío SA de CV", "rfc": "CBA9811047T2"},
+    {"id": "PRV-003", "razonSocial": "Tornillería González", "rfc": "GOMA7203158Q9"},
+    {"id": "PRV-004", "razonSocial": "Pinturas y Recubrimientos del Centro SA", "rfc": "PRC1502203M4"}
+  ],
+  "pagosRegistrados": [
+    {"proveedor": "PRV-001", "factura": "A-4390", "importe": 21300.00, "pagada": "2026-10-28"},
+    {"proveedor": "PRV-002", "factura": "CB-9850", "importe": 39875.00, "pagada": "2026-10-30"},
+    {"proveedor": "PRV-003", "factura": "T-118", "importe": 3980.50, "pagada": "2026-11-15"},
+    {"proveedor": "PRV-004", "factura": "PR-771", "importe": 12640.00, "pagada": "2026-11-05"}
+  ]
+}

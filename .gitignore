@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+infra/node_modules/
+infra/cdk.out/
+outputs.json
+.playwright-mcp/
+_respaldo-idle-hunter/
+demo/*.jsonl
+.DS_Store
